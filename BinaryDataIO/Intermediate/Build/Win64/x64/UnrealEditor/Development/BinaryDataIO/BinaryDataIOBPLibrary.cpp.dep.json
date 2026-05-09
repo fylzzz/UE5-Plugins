@@ -1,0 +1,16 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\ichoc\\documents\\unreal projects\\plugindevenv\\plugins\\binarydataio\\source\\binarydataio\\private\\binarydataiobplibrary.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\ichoc\\documents\\unreal projects\\plugindevenv\\intermediate\\build\\win64\\x64\\plugindevenveditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.inclorderoldest.h.pch",
+        "Includes": [
+            "c:\\users\\ichoc\\documents\\unreal projects\\plugindevenv\\plugins\\binarydataio\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\binarydataio\\definitions.binarydataio.h",
+            "c:\\users\\ichoc\\documents\\unreal projects\\plugindevenv\\plugins\\binarydataio\\source\\binarydataio\\public\\binarydataiobplibrary.h",
+            "c:\\users\\ichoc\\documents\\unreal projects\\plugindevenv\\plugins\\binarydataio\\intermediate\\build\\win64\\unrealeditor\\inc\\binarydataio\\uht\\binarydataiobplibrary.generated.h",
+            "c:\\users\\ichoc\\documents\\unreal projects\\plugindevenv\\plugins\\binarydataio\\source\\binarydataio\\public\\binarydataio.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

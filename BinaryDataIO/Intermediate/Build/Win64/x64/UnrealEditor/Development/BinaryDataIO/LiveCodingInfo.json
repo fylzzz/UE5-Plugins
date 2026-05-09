@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.BinaryDataIO.cpp.obj": [
+			"BinaryDataIO.init.gen.cpp.obj",
+			"BinaryDataIOBPLibrary.gen.cpp.obj",
+			"BinaryDataIO.cpp.obj",
+			"BinaryDataIOBPLibrary.cpp.obj"
+		]
+	}
+}
